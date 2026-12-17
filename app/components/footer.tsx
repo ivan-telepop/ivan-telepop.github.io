@@ -8,6 +8,7 @@ import {
   FaRss,
   FaLinkedinIn,
   FaSoundcloud,
+  FaYoutube
 } from "react-icons/fa6";
 import { TbMailFilled } from "react-icons/tb";
 import { metaData, socialLinks } from "app/config";
@@ -31,6 +32,7 @@ function SocialLinks() {
       <SocialLink href={socialLinks.linkedin} icon={FaLinkedinIn} />
       <SocialLink href={socialLinks.email} icon={TbMailFilled} />
       <SocialLink href={socialLinks.twitter} icon={FaXTwitter} />
+      <SocialLink href={socialLinks.youtube} icon={FaYoutube} />
       <a href="/rss.xml" target="_self">
         <FaRss />
       </a>

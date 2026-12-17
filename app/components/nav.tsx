@@ -6,6 +6,7 @@ const navItems = {
   "/blog": { name: "Blog" },
   "/projects": { name: "Projects" },
   "/photos": { name: "Photos" },
+  "/stereotekk": {name: "Ivan Stereotekk"}
   // "/videosurveillance": {name: "vss*"}
 };
 
@@ -15,7 +16,7 @@ export function Navbar() {
     <nav className="lg:mb-16 mb-12 py-5">
       <div className="flex flex-col md:flex-row md:items-center justify-between">
         <div className="flex items-center">
-          <Link href="/" className="text-3xl font-semibold tracking-tight">
+          <Link href="/" className="text-2xl font-semibold tracking-tight">
             {metaData.title}
           </Link>
         </div>
@@ -28,10 +29,12 @@ export function Navbar() {
             >
               {name}
             </Link>
+            
           ))}
-          <div className="pl-20">
+          {/* <div className="pl-10">
             <ThemeSwitch />
-          </div>
+          </div> */}
+          <ThemeSwitch />
         </div>
       </div>
     </nav>
