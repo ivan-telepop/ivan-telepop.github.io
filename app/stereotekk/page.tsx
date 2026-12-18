@@ -95,17 +95,14 @@ Ivan Stereotekk is music that transcends genres and borders, a reflection of mod
 width="355" 
 height="200" 
 src="https://www.youtube.com/embed/GW8yU7Z7Mro?si=uB7wssDzBJhT3PjE" 
-title="Remix YouTube video player" 
-frameborder="10" 
+title="Remix YouTube video player"  
 allow="accelerometer; 
 autoplay=false; 
 clipboard-write; 
 encrypted-media; 
 gyroscope; 
 picture-in-picture; 
-web-share" 
-referrerpolicy="strict-origin-when-cross-origin" 
-allowfullscreen>
+web-share">
 </iframe>
 
 
