@@ -80,9 +80,9 @@ Ivan Stereotekk is music that transcends genres and borders, a reflection of mod
 <Link href="https://soundcloud.com/ivanstereotekk">SoundCloud</Link> <br/>
 <Link href="https://www.youtube.com/@Ivan_Stereotekk">YouTube</Link> <br/>
 <Link href="https://www.mixcloud.com/ivanstereotekk/">MixCloud</Link> <br/>
-<Link href="https://ssirecords.bandcamp.com/album/deep-silence-ssi-059">BandCamp</Link> 
-<Link href="https://music.apple.com/us/artist/ivan-stereotekk/834646426">Apple Music</Link>
-<Link href="https://share.google/XEdxfdbZdpUYNEDQ1">Googling</Link>
+<Link href="https://ssirecords.bandcamp.com/album/deep-silence-ssi-059">BandCamp</Link> <br/>
+<Link href="https://music.apple.com/us/artist/ivan-stereotekk/834646426">Apple Music</Link><br/>
+<Link href="https://share.google/XEdxfdbZdpUYNEDQ1">Google Results</Link> <br/>
 <br/>
 </pre>
 <br/>
@@ -90,6 +90,27 @@ Ivan Stereotekk is music that transcends genres and borders, a reflection of mod
 <hr/>
 
  <div className="pb-24 prose prose-neutral dark:prose-invert ">
+
+<iframe 
+width="355" 
+height="200" 
+src="https://www.youtube.com/embed/GW8yU7Z7Mro?si=uB7wssDzBJhT3PjE" 
+title="Remix YouTube video player" 
+frameborder="10" 
+allow="accelerometer; 
+autoplay=false; 
+clipboard-write; 
+encrypted-media; 
+gyroscope; 
+picture-in-picture; 
+web-share" 
+referrerpolicy="strict-origin-when-cross-origin" 
+allowfullscreen>
+</iframe>
+
+
+
+
 
 
   <pre className="prose prose-neutral dark:prose-invert p-4 text-wrap ">
@@ -110,9 +131,9 @@ I'm happy to consider interesting offers and welcome new contacts and conversati
 You can find more about my professional background, experience and personal profile on this website, including my CV and other relevant information.
 
 Of course, I'm equally open to creative collaborations. House and techno productions, remixes, arrangements and other musical projects — 
-I'm always glad to connect with fellow artists and explore new creative directions together.
+I'm always glad to connect with fellow artists and explore new creative directions together.<br/>
 
-Thank you for being here, for listening and for keeping in touch.
+Thank you for being here, for listening and for keeping in touch. <br/>
 
 With gratitude,
 
