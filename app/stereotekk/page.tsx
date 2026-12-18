@@ -80,7 +80,10 @@ Ivan Stereotekk is music that transcends genres and borders, a reflection of mod
 <Link href="https://soundcloud.com/ivanstereotekk">SoundCloud</Link> <br/>
 <Link href="https://www.youtube.com/@Ivan_Stereotekk">YouTube</Link> <br/>
 <Link href="https://www.mixcloud.com/ivanstereotekk/">MixCloud</Link> <br/>
-<Link href="https://ssirecords.bandcamp.com/album/deep-silence-ssi-059">BandCamp</Link> <br/>
+<Link href="https://ssirecords.bandcamp.com/album/deep-silence-ssi-059">BandCamp</Link> 
+<Link href="https://music.apple.com/us/artist/ivan-stereotekk/834646426">Apple Music</Link>
+<Link href="https://share.google/XEdxfdbZdpUYNEDQ1">Googling</Link>
+<br/>
 </pre>
 <br/>
 <br/>
@@ -106,7 +109,8 @@ I'm happy to consider interesting offers and welcome new contacts and conversati
 
 You can find more about my professional background, experience and personal profile on this website, including my CV and other relevant information.
 
-Of course, I'm equally open to creative collaborations. House and techno productions, remixes, arrangements and other musical projects — I'm always glad to connect with fellow artists and explore new creative directions together.
+Of course, I'm equally open to creative collaborations. House and techno productions, remixes, arrangements and other musical projects — 
+I'm always glad to connect with fellow artists and explore new creative directions together.
 
 Thank you for being here, for listening and for keeping in touch.
 
