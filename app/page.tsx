@@ -50,11 +50,21 @@ RAG / Function Calling / Completions. <br/>
 React / Next.js / Tailwind and more.<br/>
 </pre>
 
-<p>I also have experience as a network engineer, which helps me better understand infrastructure and optimize distributed services.</p>
+<p>I also have experience working with:<br/>
+  - Network engineering (Mikrotik) <br/>
+  - Access Control Systems (ACS) <br/>
+  - CCTV Systems <br/>
+  - Intrusion Detection Systems <br/>
+  - Industrial Process Automation <br/>
+  - Fire Alarm Systems <br/>
+  
+  which helps me better understand all modern technical infrastructures.<br/>
+  
+</p>
 
 <p>I prefer clean, maintainable code and always strive to write it following best practices. I'm constantly learning, exploring new technologies and tools to be more effective in my work. Calm, reliable, and friendly — I can work both independently and as part of a team.</p>
 
-<p>If you’re looking for a developer, I’d be happy to contact!</p>
+<p>If you’re looking for a developer or my kind of technician, I’d be happy to contact!</p>
 
 <pre className="prose prose-neutral dark:prose-invert text-wrap">
 <h3>I build with React/Next.js and Tailwind</h3>
@@ -121,7 +131,7 @@ React / Next.js / Tailwind and more.<br/>
         Привет, я Иван Гончаров!
 </h3>
 <p>
-  Друзья, в настоящий момент я ищу себе вакансию (или частичную занятость) бекенд разработчика или сетевого инженера с навыками инженера слаботочных систем ! 
+  Друзья, в настоящий момент я ищу себе вакансию (или частичную занятость) бекенд разработчика или сетевого инженера с навыками инженера слаботочных систем и автоматизации на производствах ! 
   <p>Буду благодарен за вашу протекцию, передачу информации обо мне, и любую помощю в поиске мне занятости.</p>
 </p>
 <pre className="prose prose-neutral dark:prose-invert text-wrap">
@@ -131,6 +141,7 @@ React / Next.js / Tailwind and more.<br/>
 - ЛВС сети <br/> 
 - Видеонаблюдение <br/>
 - Обслуживание слаботочного оборудования <br/>
+- Автоматизация технологических процессов <br/>
 
 </pre>
 <p>
@@ -155,11 +166,22 @@ Relational Databases, SQLAlchemy. <br/>
 и постоянно изучаю технологические новинки и хорошо разбираюсь 
 в Open Source & технологиях.  <br/>
  <br/>
-Есть опыт работы с моделями LLM <br/> 
+OpenCV, LLM <br/> 
 Ollama, LangChain, OpenAI <br/>
 RAG / Function Calling / Completions. <br/>
-<p>Есть знания<Link href="https://t.me/telepopchik" className=" p-1 no-underline bg-emerald-400 dark:bg-blue-500">frontend</Link></p> <br/>
+<p>Frontend приложения,<Link href="https://ivan-telepop.github.io/photos" className=" p-1 no-underline bg-emerald-400 dark:bg-blue-500">web интерфейсы.</Link></p> 
 React / Next.js / Tailwind и др.<br/>
+
+ <br/>
+ <br/>
+В прошлом очень существенный и важный опыт работы в моей практике с <br/>
+- слаботочным оборудованием <br/>
+- видеонаблюдение <br/>
+- Компьютерные сети <br/>
+- слаботочное оборудование <br/>
+- автоматизация производственных процессов <br/>
+Все это дает возможность шире смотреть на построение систем и перспективы их использования. <br/>
+
 </pre>
 
 <p>Предпочитаю чистый, поддерживаемый код и всегда стараюсь писать его с учетом лучших практик. Учусь и сейчас, 
